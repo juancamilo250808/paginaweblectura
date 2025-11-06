@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <nav id="menu">
+        <ul>
+            <li class="menuprincipal" > <a href="paginados.html"> Actividad 1</a>
+            <li class="menuprincipal" > <a href="paginatres.html"> Actividad 2</a>
+            <li class="menuprincipal" > <a href="paginacuatro.html"> Actividad 3</a>
+            <li class="menuprincipal" > <a href="paginacinco.html"> Actividad 4</a>
+            </li>
+        </ul>
+        <img class="logo" src="IMG/logoportada.png" alt="">
+</nav>
+<div class="slideshow-container"> 
+
+<div class="mySlides fade">
+<div class="numbertext">1/7 </div>
+<img src="IMG/numerouno.png" style="width: 100%">
+<div class="text">imagen 1</div>
+</div> 
+
+<div class="mySlides fade">
+<div class="numbertext">2/3 </div>
+<img src="IMG/numerodos.png" style="width: 100%">
+<div class="text">imagen 2</div>
+</div> 
+
+<div class="mySlides fade">
+<div class="numbertext">3/3</div>
+<img src="IMG/numerotres.png" style="width: 100%">
+<div class="text">imagen 3</div>
+</div> 
+
+<a class="prev" onclick="plusSlides(-1)">{</a>
+<a class="next" onclick="plusSlides(1)">}</a>
+</div>
+<br>
+
+<div styles="text-aling:center"> 
+<span class="dot" onclick="currentslide(1)"></span>
+<span class="dot" onclick="currentslide(2)"></span>
+<span class="dot" onclick="currentslide(3)"></span>
+</div>
+
+<main class="contenido" id="contenido"> 
+  <div class="izquierda">
+<h3>INTRODUCCION </h3>
+<h2> Fomentar el habito de la lectura es importante, por lo cual se quiere implementar realizando actividades ludicas creativas apoyandonos de medios digitales que fortalezcan el conocimiento ademas del desarrollo de habilidades lectoras y escritas en cada uno de los estudiantes, del grado cuarto de basica primaria de la Institucion Educativa Tecnico Industrial Luis Orjuela esto teniendo en cuenta el avance a los niveles que cada uno tiene que dominar  </h2>
+</div>
+<div class="centro">
+<h3>OBJETIVOS</h3>
+<h2>Objetivo General: Incentivar en los niños y niñas de grado 4to de Basica de Primaria de la IEM Tecnico Luis Orjuela de Zipaquira la lectura de mitos y leyendas para mejorar los procesos de analisis y argumentacion literaria.
+  Objetivos Especificos:
+Promover mediante actividades creativas de la lectura de mitos 
+Fomentar el habito de la lectura en apoyo de la tecnologia
+Fomentar el gusto por la lectura
+Ampliar el vocabulario de los estudiantes </h2>
+ </div>
+
+ <div class="derecha">
+  <h3>JUSTIFICACION</h3>
+  <H2> La lectura es una competencia fundamental para el desarrollo integral de los estudiantes ya que no solo mejora su capacidad de comprension y analisis, tambien puede enriquecer el vocabulario de los niños ya que esto tiene un desarrollo es un vocabulario,estimula la imaginacion y fortalece sus habilidades. El proyevto busca brindarles un amor duradero por la lectura y el conocimiento </H>
+    </div>
+</main>
+ 
+<footer>
+
+</footer>
+
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+}
+</script>
+<!-- ===== PIE DE PÁGINA - COLEGIO DEL ROSARIO ===== -->
+<footer>
+<div class="footer-content">
+
+<!-- Información de contacto -->
+<div class="info">
+<p><strong>Teléfono:</strong> 3166060607</p>
+<p><strong>Dirección:</strong> Cra. 9 #7-43, Zipaquirá, Cundinamarca</p>
+<p><strong>Correo:</strong> colrosario07@hotmail.com</p>
+</div>
+</div>
+
+<!-- Línea de derechos reservados -->
+<p class="copy">©️ 2025 Colegio del Rosario | Proyecto Pedagógico de Aula</p>
+</footer>
+

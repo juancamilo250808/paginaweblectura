@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+  *{
+    margin: 0;
+    font-family: "Work Sans", sans-serif;
+}
+
+#menu{ 
+    background-color:  #79A9D1;
+    width: 100%;
+    height: 85px;
+    display:flex;
+    align-items:center;
+    justify-content: space-around;
+}
+
+    ul{
+        
+        display:flex;
+    }
+
+    .menuprincipal{
+        background-color: #283845 ;
+        display:flex;
+        width: 100px;
+        height: 45px;
+        border-style: solid;
+        border-color: black;
+        list-style-type: none;
+         text-align: center;
+         justify-content:center;
+         align-items: center;
+         margin-right: 30px;
+    }
+
+
+
+    a{
+        text-decoration: none;
+        color:rgb(255, 255, 255)
+    }
+
+    .menuprincipal:hover{
+        box-shadow: 4px 4px 5px rgb(88, 12, 150);
+      background-color: rgb(36, 36, 34) ;
+    }
+
+    .logo{
+      width: 100px;
+      height: 100px;
+      
+
+    }
+
+    .fotos{
+      background-color: #974766;
+      color: #476797;
+      width: 100%;
+      height: 85px;
+      display:flex;
+      align-items:center;
+      justify-content: space-around;
+    } 
+
+    /*---------------SLIDER IMAGENES--------------*/
+
+* {box-sizing: border-box}
+body {font-family: Verdana, sans-serif; margin:0}
+.mySlides {display: none}
+img {vertical-align: middle;}
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -10px;
+  color: white;
+  font-weight: bold;
+  font-size: 8px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+  .prev, .next,.text {font-size: 11px}
+}
+
+
+/*------------- contenido -----------*/
+
+.contenido{
+  background-color:#0a1f44;
+  width: 100%;
+  height: 650px;
+  display: flex;
+  margin: auto;
+}
+
+.izquierda{
+  background-color: rgb(137, 98, 173);
+  width: 35%;
+  height:500px;
+  margin: auto;
+}
+
+.derecha{
+  background-color: #E1E2EF;
+  width: 30%;
+  height: 500px;
+  margin: auto;
+}
+
+.centro{
+  background-color: #F2D492;
+  width: 30%;
+  height: 500px;
+  margin: auto;
+}
+h3{
+  font-size: 2em;
+}
+H2{
+  font-size: 1.5em;
+}
+
+.fotos{
+  background-color: #79A9D1;
+  width: 100%;
+  height: 800px;
+  display: flex;
+  margin: auto;
+}
+
+.izquierda{
+  background-color: rgb(137, 98, 173);
+  width: 30%;
+  height:500px;
+  margin: auto;
+}
+
+.derecha{
+  background-color: #E1E2EF;
+  width: 30%;
+  height: 500px;
+  margin: auto;
+}
+
+.centro{
+  background-color: #F2D492;
+  width: 30%;
+  height: 500px;
+  margin: auto;
+}
+h3{
+  font-size: 2em;
+}
+H2{
+  font-size: 1.5em;
+}
+
+/* ==================== PIE DE PÁGINA - COLEGIO DEL ROSARIO ==================== */
+footer {
+background-color: #0a1f44; /* Azul oscuro institucional */
+color: white;
+text-align: center;
+padding: 20px 10px;
+margin-top: 40px;
+}
+
+/* información */
+.footer-content {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 15px;
+flex-wrap: wrap;
+margin-bottom: 10px;
+}
+
+
+/* Información de contacto */
+footer .info p {
+margin: 3px 0;
+font-size: 14px;
+}
+
+/* Línea inferior del pie */
+.copy {
+font-size: 13px;
+color: #ddd;
+border-top: 1px solid rgba(255,255,255,0.2);
+padding-top: 10px;
+}
